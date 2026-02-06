@@ -8,8 +8,7 @@ All coupon information listed here is **verified from CouponTerra** to ensure ac
 👉 **Blueberry Funded Official Promo Code List**  
 https://www.couponterra.com/coupons/blueberryfunded.com  
 
-👉 **Blueberry Funded Official Affiliate Page**  
-https://blueberryfunded.com/?utm_source=affiliate&ref=583  
+👉 [Blueberry Funded Official Affiliate Page](https://blueberryfunded.com/?utm_source=affiliate&ref=583 ) 
 
 ---
 
